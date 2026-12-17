@@ -1,0 +1,10 @@
+blur_radius,total_incorrect,clean_correct_to_blur_incorrect,dominant_wrong_class,dominant_wrong_count,dominant_wrong_percentage,affected_true_classes
+0.0,36,0,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,14,38.888888888888886,1
+0.5,30,5,Tomato___Spider_mites Two-spotted_spider_mite,7,23.333333333333332,2
+1.0,291,273,Tomato___Tomato_Yellow_Leaf_Curl_Virus,67,23.02405498281787,2
+1.5,886,863,Tomato___Tomato_Yellow_Leaf_Curl_Virus,321,36.230248306997744,19
+2.0,2056,2034,Tomato___Tomato_Yellow_Leaf_Curl_Virus,1156,56.22568093385214,31
+2.5,4080,4055,Tomato___Tomato_Yellow_Leaf_Curl_Virus,2613,64.04411764705883,35
+3.0,5256,5228,Tomato___Tomato_Yellow_Leaf_Curl_Virus,3621,68.89269406392694,34
+4.0,6617,6589,Tomato___Tomato_Yellow_Leaf_Curl_Virus,3578,54.07284267795073,36
+5.0,7167,7137,Corn_(maize)___healthy,4257,59.397237337798245,37

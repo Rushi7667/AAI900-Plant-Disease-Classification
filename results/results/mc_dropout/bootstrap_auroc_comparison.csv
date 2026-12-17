@@ -1,0 +1,3 @@
+comparison,observed_AUROC_difference,CI_95_lower,CI_95_upper,bootstrap_samples
+Entropy - Confidence,0.03747399415822206,0.031668335237674025,0.04339434870884457,2000
+Entropy - Mutual Information,0.09091471234329884,0.0756535055343427,0.10583782908985842,2000

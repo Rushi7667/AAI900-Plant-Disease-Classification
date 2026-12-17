@@ -1,0 +1,8 @@
+brightness_factor,total_incorrect,clean_correct_to_corrupt_incorrect,clean_incorrect_to_corrupt_correct,dominant_wrong_class,dominant_wrong_count,dominant_wrong_percentage,affected_true_classes
+0.25,2616,2583,3,Corn_(maize)___healthy,878,33.56269113149847,32
+0.5,251,222,7,Tomato___Early_blight,45,17.92828685258964,9
+0.75,72,39,3,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,17,23.61111111111111,1
+1.0,36,0,0,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,14,38.888888888888886,1
+1.25,63,33,6,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,21,33.333333333333336,1
+1.5,218,188,6,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,46,21.10091743119266,1
+2.0,1758,1728,6,Blueberry___healthy,349,19.852104664391355,25
